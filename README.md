@@ -8,11 +8,13 @@ brew trust costajohnt/tap
 
 ```sh
 brew install --cask costajohnt/tap/murmur
+brew install --cask costajohnt/tap/awakebar
 ```
 
 | Cask | What |
 |------|------|
 | `murmur` | [Murmur](https://github.com/costajohnt/murmur), local offline voice dictation for macOS (Apple Silicon) |
+| `awakebar` | [AwakeBar](https://github.com/costajohnt/awakebar), menu bar app that keeps the Mac awake for a set time or indefinitely (Apple Silicon) |
 
 Casks here are bumped automatically by each project's release workflow.
 
