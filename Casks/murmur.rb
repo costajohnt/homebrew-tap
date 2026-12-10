@@ -1,7 +1,7 @@
 cask "murmur" do
   # version and sha256 are rewritten by costajohnt/murmur's release workflow.
-  version "1.5.0"
-  sha256 "9cb6cc69d9ce3a5c996cbf642e11c55da15dc247eb7aef5036c0b5070f3fb4c1"
+  version "1.5.1"
+  sha256 "c96f2f04b970ae98fd8663cc4feb94b66aebefa8fcf9c661fa9c9594195aecf8"
 
   url "https://github.com/costajohnt/murmur/releases/download/v#{version}/Murmur-v#{version}.zip"
   name "Murmur"
