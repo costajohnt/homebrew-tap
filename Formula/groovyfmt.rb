@@ -2,28 +2,28 @@
 class Groovyfmt < Formula
   desc "Fast formatter and linter for Groovy, Gradle build scripts, and Jenkinsfiles"
   homepage "https://github.com/costajohnt/groovyfmt"
-  version "0.32.0"
+  version "0.32.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/costajohnt/groovyfmt/releases/download/v#{version}/groovyfmt-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "56fa5112742713e0b84e2e7eebe25082ba785be9d6cd4b11b7a1feadf3b05f80"
+      sha256 "c523c38009a9fb348129f9daf800a572e3731c1decb2c523d7aedb9b3c88184f"
     end
     on_intel do
       url "https://github.com/costajohnt/groovyfmt/releases/download/v#{version}/groovyfmt-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "34efa12a73669f363ff9e29a0ac9e1ffedaa8eaf27fc67a9dd7c68d68d5a09d1"
+      sha256 "9373bcffcc3d7a90eef534d8fee19ef835d2922dd0b4e3d45064ba8ba12ba463"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/costajohnt/groovyfmt/releases/download/v#{version}/groovyfmt-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d748113e3f80d58a9fb2e6b6d9e169dacd88d59469f523a7498b3c936b78bfff"
+      sha256 "6f54994d8e3f91189484233b1f8fe063181a24c7471035331cbb383c5de05793"
     end
     on_intel do
       url "https://github.com/costajohnt/groovyfmt/releases/download/v#{version}/groovyfmt-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e459cb27bb8518668b8dade49d6cdd5f99cc9f6885c01ef53b49bb4be1fce265"
+      sha256 "702eedde87e23f88665973b062ec15d35acb8e39be3c76b56664a9e06eff7c89"
     end
   end
 
