@@ -5,23 +5,23 @@ class Rbcop < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/costajohnt/rbcop/releases/download/v0.5.0/rbcop-0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "31a7c8b63a4c5cb9291692a5d5d9fc79dca515c2bfaf0e9098dd06e5e6e6f1bb"
+      url "https://github.com/costajohnt/rbcop/releases/download/v0.6.0/rbcop-0.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "23d14aa7e09e77f5d486e78b29bc134f129de7806df2aeb1d02aec714a374a55"
     end
     on_intel do
-      url "https://github.com/costajohnt/rbcop/releases/download/v0.5.0/rbcop-0.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f354f51c3ba2fe0ff250cfa6e7f7ce8c28fefc235e28e11d512af0f772b1e4a7"
+      url "https://github.com/costajohnt/rbcop/releases/download/v0.6.0/rbcop-0.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "3c33abef4f053817aaff9a6744eee874534b88abbe7b5b776890fd3912a4758a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/costajohnt/rbcop/releases/download/v0.5.0/rbcop-0.5.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "623cf31d0da9e2f5e4ac136a421e56e9e307107712114c256d862f6b8239e0db"
+      url "https://github.com/costajohnt/rbcop/releases/download/v0.6.0/rbcop-0.6.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bde1878d947dd6c3542c3d803a06ad22e5f192c99516e1d2c9973373bc0b2baa"
     end
     on_intel do
-      url "https://github.com/costajohnt/rbcop/releases/download/v0.5.0/rbcop-0.5.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "96cbe319c6e37ae0bb90d8d73b086c4170928130d9f93785a3d613ab67e216aa"
+      url "https://github.com/costajohnt/rbcop/releases/download/v0.6.0/rbcop-0.6.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "04bbbc7b399160e7101b361aa9564cfd1ad7ee0344ba50d133db888a985356df"
     end
   end
 
@@ -33,7 +33,7 @@ class Rbcop < Formula
   test do
     (testpath/"Gemfile").write ""
     (testpath/"a.rb").write "x = \"a\"\nputs x\n"
-    assert_equal "1.92.2\n", shell_output("#{bin}/rbcop -v")
+    assert_equal "1.93.0\n", shell_output("#{bin}/rbcop -v")
     assert_match "Style/StringLiterals", shell_output("#{bin}/rbcop -f e a.rb", 1)
   end
 end
