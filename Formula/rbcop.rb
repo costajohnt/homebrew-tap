@@ -5,23 +5,23 @@ class Rbcop < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/costajohnt/rbcop/releases/download/v0.8.1/rbcop-0.8.1-aarch64-apple-darwin.tar.gz"
-      sha256 "5c2a0a6036d9821a4197bd82f8ae669a7ced633c85f70d83f5c046107cdfc3b7"
+      url "https://github.com/costajohnt/rbcop/releases/download/v0.9.0/rbcop-0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "e4ba64de9a9ac99f8b26c58be65434240fd43eba97e6dd103803f88d8fd9e8ce"
     end
     on_intel do
-      url "https://github.com/costajohnt/rbcop/releases/download/v0.8.1/rbcop-0.8.1-x86_64-apple-darwin.tar.gz"
-      sha256 "6dd96e40f328a61d35aac6101d9e90c4822f5a4f03566c5148e7ec698d36ebba"
+      url "https://github.com/costajohnt/rbcop/releases/download/v0.9.0/rbcop-0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "3959be03fc09b24082e9cc25c3b49131655b086d7a0acea0d91b6669a5db48e5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/costajohnt/rbcop/releases/download/v0.8.1/rbcop-0.8.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8128c328c0182ac926c6c36618327dac7952f42c09fdf16a24119a3f20856c75"
+      url "https://github.com/costajohnt/rbcop/releases/download/v0.9.0/rbcop-0.9.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6452a90a3134720dad4e4639419563abec9c062d4d0357b09ac651127b998755"
     end
     on_intel do
-      url "https://github.com/costajohnt/rbcop/releases/download/v0.8.1/rbcop-0.8.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "28f27645752f3fabecd89d92f5f13faa8f06e08c2a31682c3bd221d4e6fa0a8c"
+      url "https://github.com/costajohnt/rbcop/releases/download/v0.9.0/rbcop-0.9.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2fb53bb7e02d0fec83981c724afe0966bdb35d84ce52354d5edf0a93e163dffc"
     end
   end
 
